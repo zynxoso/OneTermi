@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Default: Vercel Dark */
+  --background: 0 0% 4%;
+  --foreground: 0 0% 93%;
+  --card: 0 0% 7%;
+  --card-foreground: 0 0% 93%;
+  --popover: 0 0% 7%;
+  --popover-foreground: 0 0% 93%;
+  --primary: 0 0% 100%;
+  --primary-foreground: 0 0% 4%;
+  --secondary: 0 0% 11%;
+  --secondary-foreground: 0 0% 93%;
+  --muted: 0 0% 11%;
+  --muted-foreground: 0 0% 50%;
+  --accent: 212 100% 48%;
+  --accent-hover: 212 90% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 12%;
+  --input: 0 0% 12%;
+  --ring: 212 100% 48%;
+  --radius: 0.375rem;
+}
+
+[data-theme='cursor'] {
+  --background: 0 0% 10%;
+  --foreground: 40 5% 74%;
+  --card: 0 0% 13%;
+  --card-foreground: 40 5% 74%;
+  --popover: 0 0% 13%;
+  --popover-foreground: 40 5% 74%;
+  --primary: 19 100% 48%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 17%;
+  --secondary-foreground: 40 5% 74%;
+  --muted: 0 0% 17%;
+  --muted-foreground: 40 3% 45%;
+  --accent: 19 100% 48%;
+  --accent-hover: 19 100% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 344 66% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 18%;
+  --input: 0 0% 18%;
+  --ring: 19 100% 48%;
+}
+
+[data-theme='cursor-light'] {
+  --background: 40 5% 96%;
+  --foreground: 40 6% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 40 6% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 40 6% 15%;
+  --primary: 19 100% 48%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 40 5% 92%;
+  --secondary-foreground: 40 6% 15%;
+  --muted: 40 5% 92%;
+  --muted-foreground: 40 3% 40%;
+  --accent: 19 100% 48%;
+  --accent-hover: 19 100% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 344 66% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 40 5% 90%;
+  --input: 40 5% 90%;
+  --ring: 19 100% 48%;
+}
+
+[data-theme='vercel'] {
+  --background: 0 0% 4%;
+  --foreground: 0 0% 93%;
+  --card: 0 0% 7%;
+  --card-foreground: 0 0% 93%;
+  --popover: 0 0% 7%;
+  --popover-foreground: 0 0% 93%;
+  --primary: 0 0% 100%;
+  --primary-foreground: 0 0% 4%;
+  --secondary: 0 0% 11%;
+  --secondary-foreground: 0 0% 93%;
+  --muted: 0 0% 11%;
+  --muted-foreground: 0 0% 50%;
+  --accent: 212 100% 48%;
+  --accent-hover: 212 90% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 12%;
+  --input: 0 0% 12%;
+  --ring: 212 100% 48%;
+}
+
+[data-theme='vercel-light'] {
+  --background: 0 0% 98%;
+  --foreground: 0 0% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 9%;
+  --primary: 0 0% 9%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 9%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 40%;
+  --accent: 212 100% 48%;
+  --accent-hover: 212 90% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 92%;
+  --input: 0 0% 92%;
+  --ring: 212 100% 48%;
+}
+
+[data-theme='light'] {
+  --background: 0 0% 98%;
+  --foreground: 0 0% 9%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 9%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 9%;
+  
+  --primary: 0 0% 9%;
+  --primary-foreground: 0 0% 98%;
+  
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 9%;
+  
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 40%;
+  
+  --accent: 212 100% 48%;
+  --accent-hover: 212 90% 40%;
+  --accent-foreground: 0 0% 100%;
+  
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  
+  --border: 0 0% 92%;
+  --input: 0 0% 92%;
+  --ring: 212 100% 48%;
+}
+
+[data-theme='dracula'] {
+  --background: 231 15% 18%;
+  --foreground: 60 30% 96%;
+  --card: 231 15% 24%;
+  --card-foreground: 60 30% 96%;
+  --popover: 231 15% 24%;
+  --popover-foreground: 60 30% 96%;
+  --primary: 265 89% 78%;
+  --primary-foreground: 231 15% 18%;
+  --secondary: 231 15% 30%;
+  --secondary-foreground: 60 30% 96%;
+  --muted: 231 15% 30%;
+  --muted-foreground: 231 18% 51%;
+  --accent: 326 100% 74%;
+  --accent-hover: 326 90% 64%;
+  --accent-foreground: 231 15% 18%;
+  --border: 231 15% 30%;
+  --input: 231 15% 30%;
+  --ring: 265 89% 78%;
+}
+
+[data-theme='onedark'] {
+  --background: 220 13% 15%;
+  --foreground: 219 14% 71%;
+  --card: 220 13% 18%;
+  --card-foreground: 219 14% 71%;
+  --popover: 220 13% 18%;
+  --popover-foreground: 219 14% 71%;
+  --primary: 207 82% 66%;
+  --primary-foreground: 220 13% 15%;
+  --secondary: 220 13% 22%;
+  --secondary-foreground: 219 14% 71%;
+  --muted: 220 13% 22%;
+  --muted-foreground: 219 9% 40%;
+  --accent: 95 38% 62%;
+  --accent-hover: 95 35% 52%;
+  --accent-foreground: 220 13% 15%;
+  --border: 220 14% 11%;
+  --input: 220 14% 11%;
+  --ring: 207 82% 66%;
+}
+
+[data-theme='vscode'] {
+  --background: 0 0% 12%;
+  --foreground: 0 0% 83%;
+  --card: 0 0% 15%;
+  --card-foreground: 0 0% 83%;
+  --popover: 0 0% 15%;
+  --popover-foreground: 0 0% 83%;
+  --primary: 203 84% 33%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 20%;
+  --secondary-foreground: 0 0% 83%;
+  --muted: 0 0% 20%;
+  --muted-foreground: 0 0% 52%;
+  --accent: 203 84% 33%;
+  --accent-hover: 203 80% 40%;
+  --accent-foreground: 0 0% 100%;
+  --border: 0 0% 24%;
+  --input: 0 0% 24%;
+  --ring: 203 84% 33%;
+}
+
+/* Custom Scrollbars matching Vercel minimal styling */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Custom xterm styles with Vercel aesthetic */
+.xterm-container {
+  height: 100%;
+  width: 100%;
+  padding: 8px;
+}
+
+.xterm {
+  padding: 4px;
+}
+
+.xterm .xterm-viewport {
+  background-color: transparent !important;
+}
+
+/* Frameless Window Drag Zone */
+.drag-zone {
+  -webkit-app-region: drag;
+}
+.no-drag-zone {
+  -webkit-app-region: no-drag;
+}
+
+/* Mesh Gradient Background for Vercel/Next.js signature vibe */
+.bg-mesh-gradient {
+  background-color: hsl(var(--background));
+  background-image: 
+    radial-gradient(at 10% 20%, hsla(212, 100%, 48%, 0.15) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, hsla(168, 75%, 60%, 0.1) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, hsla(326, 100%, 74%, 0.1) 0px, transparent 50%);
+  background-size: 100% 100%;
+}
