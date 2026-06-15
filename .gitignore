@@ -4,7 +4,6 @@ node_modules/
 .pnp.js
 
 # Build outputs
-dist/
 out/
 build/
 *.tsbuildinfo
@@ -59,4 +58,3 @@ package-lock.json
 *.flatpak
 
 PRD
-dist

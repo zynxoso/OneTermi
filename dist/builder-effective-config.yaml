@@ -1,0 +1,23 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.onetermi.app
+productName: OneTermi
+publish: null
+win:
+  target: nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: OneTermi
+files:
+  - filter:
+      - dist/main/**/*
+      - dist/renderer/**/*
+      - package.json
+asar: true
+asarUnpack:
+  - node_modules/@lydell/node-pty
+electronVersion: 31.7.7
